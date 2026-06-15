@@ -1,103 +1,98 @@
-# marjoballabani.me
+# Priyanshu Shandilya Portfolio
 
-A neo-brutalist personal portfolio built with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools, no dependencies - just raw code with bold design choices.
+A neo-brutalist personal portfolio built with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools, no dependencies — just raw code with bold design choices, interactive animations, and a terminal-style resume.
 
-This is a personal fun project, not a production template. The code prioritizes creativity and experimentation over best practices. It's a playground for trying out ideas, animations, and interactions - not a reference architecture.
+This portfolio represents my work, experience, skills, projects, and journey as a Pre-Final Year B.Tech CSE student at DIT University, Dehradun, and an aspiring Full Stack / Frontend Developer.
 
-**[Live Site](https://marjoballabani.me)**
+**[Live Site](https://personal-portfolio-sigma-hazel.vercel.app/)**
+
+## About Me
+
+Hi, I am **Priyanshu Shandilya**, a Pre-Final Year B.Tech Computer Science Engineering student at **DIT University, Dehradun**.
+
+I am passionate about building responsive, scalable, and user-friendly web applications using modern technologies like React.js, Node.js, Express.js, MongoDB, JavaScript, and Tailwind CSS.
+
+I am actively looking for **Software Development Internship**, **Frontend Developer Internship**, and **Full Stack Developer Internship** opportunities.
+
+## Experience
+
+### Frontend Developer Intern — FlyRank AI
+- Developed responsive and user-friendly web interfaces using React.js.
+- Built reusable frontend components.
+- Improved UI/UX and frontend performance.
+- Worked on clean and production-ready frontend features.
+
+### Postman API Expert — DIT University
+- Worked with REST API testing and documentation.
+- Created API collections and tested backend endpoints.
+- Improved understanding of API workflows, JSON, authentication, and request-response handling.
+
+### Google Cloud Facilitator
+- Participated in Google Cloud learning challenges.
+- Explored cloud services, deployment concepts, and cloud architecture.
+- Gained hands-on experience with Google Cloud tools.
+
+### GSSoC Contributor
+- Participated in GirlScript Summer of Code.
+- Contributed to open-source projects.
+- Worked with Git, GitHub, Issues, and Pull Requests.
+
+## Projects
+
+### Pow Care
+A full-stack pet care platform with authentication, appointment management, treatment records, and responsive UI.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB  
+**Live:** https://pow-connect.pages.dev/login  
+**GitHub:** https://github.com/Priyanshu-shandilya/paw-care
+
+### Products API
+A RESTful backend API project for managing products with CRUD operations, MongoDB integration, routes, controllers, and API testing using Postman.
+
+**Tech Stack:** Node.js, Express.js, MongoDB, Postman
+
+### Folia Dashboard
+A modern finance dashboard with analytics, charts, responsive design, and admin-style dashboard components.
+
+**Tech Stack:** React, Chart.js, JavaScript, CSS  
+**Live:** https://folia-dashboard.vercel.app/
 
 ## What is Neo-Brutalism?
 
-Neo-brutalism (also called neo-brutalist web design) is a UI style inspired by brutalist architecture - raw, bold, and unapologetically loud. It rejects the polished, rounded, drop-shadowed sameness of modern web design and replaces it with:
+Neo-brutalism is a bold and raw UI style inspired by brutalist architecture. It uses strong borders, high-contrast colors, flat shadows, and intentionally visible design structure.
 
-- **Thick black borders** - every element has a hard, visible edge
-- **Flat, offset box shadows** - no soft gradients or blurs, just solid color blocks shifted by a few pixels (`box-shadow: 8px 8px 0 #000`)
-- **High-contrast color palettes** - bright yellows, pinks, cyans, and greens on white/dark backgrounds
-- **Visible structure** - the "bones" of the layout are intentionally exposed, not hidden behind smooth transitions
-- **Playful imperfection** - torn paper edges, tape stickers, hand-drawn vibes mixed with geometric precision
+This portfolio uses neo-brutalist design with:
 
-This site leans into a **hand-crafted, scrapbook-like** take on neo-brutalism: paper tear dividers, a falling SVG terminal icon, highlight markers that animate on scroll, and a treasure map hidden behind a book-flip animation.
+- Thick visible borders
+- Bright accent colors
+- Flat offset shadows
+- Animated highlights
+- Terminal-inspired UI
+- Interactive journey/map section
+- Bold typography and playful visual elements
 
-## Design Decisions
+## Design Features
 
-### Color System
+### Hero Section
+A bold introduction section with animated text, decorative elements, and a professional personal brand presentation.
 
-The palette uses CSS custom properties for light/dark theming:
+### Journey Section
+An interactive experience section showing my portfolio journey, activities, and experience.
 
-| Color | Variable | Usage |
-|-------|----------|-------|
-| Yellow | `--yellow` | Primary accent, CTAs, loader |
-| Cyan | `--cyan` | Code elements, highlights |
-| Pink | `--pink` | Secondary accent, highlights |
-| Green | `--green` | Success states, highlights |
-| Black | `--border` | Borders, shadows, text |
+### Projects Section
+A focused showcase of my main projects:
+- Pow Care
+- Products API
+- Folia Dashboard
 
-### Typography
-
-- **Space Grotesk** - headings and body text (geometric sans-serif that fits the brutalist aesthetic)
-- **Space Mono** - code snippets and terminal elements
-- **Caveat** - handwritten annotations (the "human touch" element)
-
-### Key Design Elements
-
-**Paper Tear Effect** - Sections are separated by SVG-drawn torn paper edges that close on scroll with a parallax effect, finished by a tape sticker that "seals" the tear back together.
-
-**Book Flip Timeline** - The journey section starts as a closed treasure map that flips open like a book page to reveal the career timeline underneath.
-
-**Scroll-Driven Highlights** - Text highlights animate in from left/right as you scroll, mimicking a highlighter pen being drawn across the page.
-
-**Interactive Map** - Leaflet.js with Stamen watercolor tiles, styled with a grid overlay and pirate illustration. Clicking timeline entries flies to the corresponding map marker.
-
-**Matrix Typing Effect** - The hero greeting scrambles through random characters before resolving to the final text.
-
-**Falling Decorative Icons** - SVG icons around the hero photo drop with gravity when you start scrolling.
-
-## Terminal Mode
-
-Visit [/terminal.html](https://marjoballabani.me/terminal.html) for an interactive terminal-style resume.
-
-Features:
-- Type `help` to see available commands
-- Multiple color themes (Default, Dracula, Solarized, Nord)
-- Split terminal panes (horizontal/vertical)
-- Built-in Snake game (via p5.js)
-- Command history with arrow keys
-
-## Project Structure
-
-```
-.
-├── index.html          # Main portfolio (neo-brutalist)
-├── neo-styles.css      # Styles for index.html
-├── terminal.html       # Terminal-style resume
-├── styles.css          # Styles for terminal.html
-├── script.js           # Terminal logic & commands
-├── favicon.svg         # Site favicon
-├── image/              # Assets (avatar, icons, pirate)
-├── CNAME               # Custom domain config
-├── robots.txt          # Search engine directives
-├── sitemap.xml         # Sitemap for SEO
-└── LICENSE             # MIT License
-```
-
-## Tech Stack
-
-- **HTML/CSS/JS** - no frameworks, no build step
-- **Leaflet.js** - interactive journey map
-- **p5.js** - Snake game in terminal mode
-- **Font Awesome** - icons
-- **Google Fonts** - Space Grotesk, Space Mono, Caveat, Fira Code
-
-## Run Locally
+### Terminal Resume
+The portfolio includes an interactive terminal-style resume where users can type commands like:
 
 ```bash
-# Any static server works
-npx serve .
-
-# or
-python3 -m http.server 8000
-```
-
-## License
-
-This project is **proprietary**. All rights reserved. You may browse the source code for inspiration, but copying, modifying, or redistributing any part of it without written permission is not allowed. See the [LICENSE](LICENSE) file for details.
+help
+about
+skills
+experience
+education
+contact
+projects
