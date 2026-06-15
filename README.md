@@ -4,7 +4,7 @@ A neo-brutalist personal portfolio built with vanilla HTML, CSS, and JavaScript.
 
 This portfolio represents my work, experience, skills, projects, and journey as a Pre-Final Year B.Tech CSE student at DIT University, Dehradun, and an aspiring Full Stack / Frontend Developer.
 
-**[Live Site](https://personal-portfolio-sigma-hazel.vercel.app/)**
+**[Live Site] (https://final-portfoliolook-blush.vercel.app/)
 
 ## About Me
 
